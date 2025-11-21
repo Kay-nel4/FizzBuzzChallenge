@@ -1,0 +1,14 @@
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.AssemblyInfoInputs.cache
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.AssemblyInfo.cs
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.csproj.CoreCompileInputs.cache
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\bin\Debug\net8.0\FizzBuzzChallenge.exe
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\bin\Debug\net8.0\FizzBuzzChallenge.deps.json
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\bin\Debug\net8.0\FizzBuzzChallenge.runtimeconfig.json
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\bin\Debug\net8.0\FizzBuzzChallenge.dll
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\bin\Debug\net8.0\FizzBuzzChallenge.pdb
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.dll
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\refint\FizzBuzzChallenge.dll
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.pdb
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.genruntimeconfig.cache
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\ref\FizzBuzzChallenge.dll
