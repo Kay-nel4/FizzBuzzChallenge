@@ -12,3 +12,4 @@ C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\refint\FizzBuzzC
 C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.pdb
 C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.genruntimeconfig.cache
 C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\ref\FizzBuzzChallenge.dll
+C:\Users\kayne\Desktop\repos\FizzBuzzChallenge\obj\Debug\net8.0\FizzBuzzChallenge.sourcelink.json
